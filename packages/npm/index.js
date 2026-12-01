@@ -3,7 +3,7 @@
  *   const xe = require('xeroemoji');
  *   xe.get('👍🏿').svgUrl   // https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/svg/1f44d-1f3ff.svg
  */
-const VERSION = '1.0.2';
+const VERSION = '1.0.3';
 const ART_TAG = 'v1.0.2';   // the GitHub tag the images are served from (first CC BY 4.0 release; art unchanged since v1.0.0)
 let MAP = null;
 function map() {

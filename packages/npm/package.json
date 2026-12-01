@@ -1,6 +1,6 @@
 {
   "name": "xeroemoji",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Xero Emoji lookup: 3,963 Unicode Emoji 18.0 emoji -> SVG/PNG URLs (GitHub), names, groups, skin tones, plus the browser replacer.",
   "main": "index.js",
   "types": "index.d.ts",

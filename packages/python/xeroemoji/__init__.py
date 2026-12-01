@@ -10,7 +10,7 @@ Data: emoji-map.json, from (in order) $XEROEMOJI_MAP, the copy bundled in this p
 or GitHub. Artwork: CC BY 4.0, credit "Xero Emoji by Max Infeld, CC BY 4.0" (see LICENSING.md)."""
 import html, json, os, re, urllib.request
 
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 ART_TAG = 'v1.0.2'  # the GitHub tag the images are served from (first CC BY 4.0 release; art unchanged since v1.0.0)
 REPO = 'maximusmaximus/xeroemoji'
 CDN = os.environ.get('XEROEMOJI_CDN_BASE', f'https://raw.githubusercontent.com/{REPO}/{ART_TAG}/')
