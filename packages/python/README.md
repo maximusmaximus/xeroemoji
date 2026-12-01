@@ -1,6 +1,6 @@
 # xeroemoji
 
-A zero-dependency lookup library, CLI and MCP server for [Xero Emoji](https://github.com/maximusmaximus/xeroemoji) by Max Infeld: 3,963 Unicode Emoji 18.0 emoji, including every skin tone. The package bundles the emoji map; images are served from jsDelivr (pinned to the `v1.0.0` art tag), or from your own host via `XEROEMOJI_CDN_BASE`.
+A zero-dependency lookup library, CLI and MCP server for [Xero Emoji](https://github.com/maximusmaximus/xeroemoji) by Max Infeld: 3,963 Unicode Emoji 18.0 emoji, including every skin tone. The package bundles the emoji map; images are served from GitHub (pinned to the `v1.0.2` art tag), or from your own host via `XEROEMOJI_CDN_BASE`.
 
 ```sh
 pip install xeroemoji
@@ -8,7 +8,7 @@ pip install xeroemoji
 
 ```python
 import xeroemoji as xe
-xe.get('👍🏿')['png_url']     # https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/png/1f44d-1f3ff.png
+xe.get('👍🏿')['png_url']     # https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/png/1f44d-1f3ff.png
 xe.search('pizza', limit=3)
 xe.variants('👋')            # the default + 5 skin tones
 xe.emojify('hi 👋🏽')          # HTML with <img> tags

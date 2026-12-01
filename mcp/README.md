@@ -1,7 +1,7 @@
 # Xero Emoji MCP server
 
 This is a small [Model Context Protocol](https://modelcontextprotocol.io) server. It lets AI agents and IDEs look up Xero Emoji and get their SVG/PNG URLs.
-It is plain Python 3.9+, uses stdio with JSON-RPC 2.0, and has **no dependencies**. Data comes from the repo's `demos/emoji-map.json`, the copy bundled in the wheel, or the jsDelivr CDN.
+It is plain Python 3.9+, uses stdio with JSON-RPC 2.0, and has **no dependencies**. Data comes from the repo's `demos/emoji-map.json`, the copy bundled in the wheel, or GitHub.
 
 | tool | input | returns |
 |---|---|---|
@@ -41,7 +41,7 @@ uvx --from "git+https://github.com/maximusmaximus/xeroemoji#subdirectory=package
 
 Environment variables (optional):
 - `XEROEMOJI_MAP`: path to another `emoji-map.json`.
-- `XEROEMOJI_CDN_BASE`: base URL for images, e.g. your own host. The default is `https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/`.
+- `XEROEMOJI_CDN_BASE`: base URL for images, e.g. your own host. The default is `https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/`.
 
 ## Tests
 ```bash

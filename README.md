@@ -57,7 +57,7 @@ xe.search('pizza', limit=3)     # find emoji by name
 xe.emojify('hi 👋🏽')             # HTML with Xero Emoji <img> tags
 ```
 
-Images load from the jsDelivr CDN by default. To host them yourself, download the zips from the [latest release](https://github.com/maximusmaximus/xeroemoji/releases/latest) and point the package at your copy (`xe.setBase('/static/xeroemoji/')` in JS). More details are in the [npm package guide](packages/npm/README.md), the [Python package guide](packages/python/README.md) and [docs/USAGE.md](docs/USAGE.md).
+Images load from GitHub by default. To host them yourself, download the zips from the [latest release](https://github.com/maximusmaximus/xeroemoji/releases/latest) and point the package at your copy (`xe.setBase('/static/xeroemoji/')` in JS). More details are in the [npm package guide](packages/npm/README.md), the [Python package guide](packages/python/README.md) and [docs/USAGE.md](docs/USAGE.md).
 
 ## Color emoji font
 
@@ -66,8 +66,8 @@ A COLRv1 color font covering all 3,963 emoji (ZWJ sequences, skin tones, flags a
 ```css
 @font-face {
   font-family: "Xero Emoji";
-  src: url("https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.1.0/fonts/XeroEmoji-COLRv1.woff2") format("woff2"),
-       url("https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.1.0/fonts/XeroEmoji-COLRv1.ttf") format("truetype");
+  src: url("https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.1.0/fonts/XeroEmoji-COLRv1.woff2") format("woff2"),
+       url("https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.1.0/fonts/XeroEmoji-COLRv1.ttf") format("truetype");
   font-display: swap;
 }
 body { font-family: system-ui, sans-serif, "Xero Emoji"; }
@@ -103,19 +103,19 @@ The cover art from the *Xero Worlds* book as posters, with no glow on the text. 
 
 ## For app developers
 
-All examples use the stable URLs below. Pin `@v1.0.2` in production; `@latest` follows the newest release.
+All examples use the stable URLs below. Pin `v1.0.2` in production; `main` follows the default branch.
 
-**1. One image from the CDN** (jsDelivr, served straight from this repo):
+**1. One image from GitHub:**
 ```html
-<img src="https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@latest/svg/1f680.svg" alt="🚀" width="32" height="32">
-<img src="https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/png/1f44d-1f3ff.png" alt="👍🏿" width="64" height="64">
+<img src="https://raw.githubusercontent.com/maximusmaximus/xeroemoji/main/svg/1f680.svg" alt="🚀" width="32" height="32">
+<img src="https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/png/1f44d-1f3ff.png" alt="👍🏿" width="64" height="64">
 ```
 
 **2. Turn every emoji on a page into Xero Emoji** (about 5 KB of JS, no build step):
 ```html
-<script src="https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/demos/xero-emoji.js"></script>
+<script src="https://maximusmaximus.github.io/xeroemoji/demos/xero-emoji.js"></script>
 <script>
-  XeroEmoji.load({ base: 'https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/' })
+  XeroEmoji.load({ base: 'https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/' })
     .then(X => X.parse(document.body));   // or: el.innerHTML = X.toHTML('Ship it 🚀👍🏽')
 </script>
 <style>img.xero-emoji { width: 1.35em; height: 1.35em; vertical-align: -0.3em; }</style>
@@ -143,7 +143,7 @@ npx xeroemoji get 👍🏿          # metadata + URLs; also: search cat · varia
 ```
 ```js
 const xe = require('xeroemoji');           // ships only the emoji map (440 KB); images come from the CDN
-xe.get('👩🏽‍🚀').svgUrl                     // https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@v1.0.2/svg/1f469-1f3fd-200d-1f680.svg
+xe.get('👩🏽‍🚀').svgUrl                     // https://raw.githubusercontent.com/maximusmaximus/xeroemoji/v1.0.2/svg/1f469-1f3fd-200d-1f680.svg
 xe.search('cat', { limit: 5 }); xe.variants('👋'); xe.setBase('/static/xeroemoji/');   // self-host after unzipping
 ```
 
@@ -251,8 +251,8 @@ so you can swap the folder in any path or URL:
   git clone --filter=blob:none --sparse https://github.com/maximusmaximus/xeroemoji.git
   cd xeroemoji && git sparse-checkout set blackline
   ```
-- Single files: `https://raw.githubusercontent.com/maximusmaximus/xeroemoji/main/blackline/svg/1f600.svg`, or the
-  CDN `https://cdn.jsdelivr.net/gh/maximusmaximus/xeroemoji@main/blackline/png/1f600.png` (the black line set isn't in the v1.0.0 release, so use `@main`).
+- Single files: `https://raw.githubusercontent.com/maximusmaximus/xeroemoji/main/blackline/svg/1f600.svg`, or
+  `https://raw.githubusercontent.com/maximusmaximus/xeroemoji/main/blackline/png/1f600.png` (the black line set isn't in the v1.0.0 release, so use `main`).
 - The npm and Python packages return colour URLs only. To get the black line file, replace `svg/` or `png/` in the
   path they return with `blackline/svg/` or `blackline/png/`.
 

@@ -1,19 +1,19 @@
 """xeroemoji - look up Xero Emoji (3,963 emoji, Unicode Emoji 18.0) by emoji, codepoint or name, and get SVG/PNG URLs.
 
     import xeroemoji as xe
-    xe.get('👍🏿')            # {'file': '1f44d-1f3ff', 'svg_url': 'https://cdn.jsdelivr.net/gh/...', ...}
+    xe.get('👍🏿')            # {'file': '1f44d-1f3ff', 'svg_url': 'https://raw.githubusercontent.com/maximusmaximus/xeroemoji/...', ...}
     xe.search('cat', limit=5)
     xe.variants('👋')        # the default + 5 skin tones
     xe.emojify('hi 👋🏽')    # HTML with <img> tags
 
 Data: emoji-map.json, from (in order) $XEROEMOJI_MAP, the copy bundled in this package, the repo's demos/emoji-map.json,
-or the jsDelivr CDN. Artwork: CC BY 4.0, credit "Xero Emoji by Max Infeld, CC BY 4.0" (see LICENSING.md)."""
+or GitHub. Artwork: CC BY 4.0, credit "Xero Emoji by Max Infeld, CC BY 4.0" (see LICENSING.md)."""
 import html, json, os, re, urllib.request
 
 __version__ = '1.0.2'
 ART_TAG = 'v1.0.2'  # the GitHub tag the images are served from (first CC BY 4.0 release; art unchanged since v1.0.0)
 REPO = 'maximusmaximus/xeroemoji'
-CDN = os.environ.get('XEROEMOJI_CDN_BASE', f'https://cdn.jsdelivr.net/gh/{REPO}@{ART_TAG}/')
+CDN = os.environ.get('XEROEMOJI_CDN_BASE', f'https://raw.githubusercontent.com/{REPO}/{ART_TAG}/')
 PAGES = f'https://maximusmaximus.github.io/xeroemoji/'
 LICENSE = ('Artwork CC BY 4.0, free for any use including commercial (credit "Xero Emoji by Max Infeld, CC BY 4.0", '
            'link https://github.com/maximusmaximus/xeroemoji). Details: https://github.com/maximusmaximus/xeroemoji/blob/main/LICENSING.md')
