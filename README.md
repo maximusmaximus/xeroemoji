@@ -7,6 +7,13 @@
 
 **Get it:** [Gallery](https://maximusmaximus.github.io/xeroemoji/demos/) · [The book: Xero Emoji Specimen Guide](https://xeroemoji.grok.me/book) · [Emojipedia](https://emojipedia.org/xero) · [Zenodo archive](https://zenodo.org/records/24424994) · [Internet Archive](https://archive.org/details/xero-emoji-1.1.1) · [Penpot Hub](https://penpot.app/penpothub/libraries-templates/xero-emoji) · [Hugging Face](https://huggingface.co/datasets/XerographerFonts/xero-emoji) · [DEV how-to](https://dev.to/xerographerfonts/use-xero-emoji-from-npm-and-jsdelivr-36j7) · [Hashnode how-to](https://xerographerfonts.hashnode.dev/use-xero-emoji-from-npm-and-jsdelivr) · [DEV Iconify how-to](https://dev.to/xerographerfonts/use-xero-emoji-in-react-vue-and-tailwind-with-iconify-3cmm) · [Hashnode Iconify how-to](https://xerographerfonts.hashnode.dev/use-xero-emoji-iconify-react-vue-tailwind) · [Iconify](https://icon-sets.iconify.design/xero-emoji/) · [Iconify npm](https://www.npmjs.com/package/@iconify-json/xero-emoji) · [emoji.gg](https://emoji.gg/user/maximusmaximus) · [emoji.gg pack](https://emoji.gg/pack/930854-xero-emoji) · [npm](https://www.npmjs.com/package/xeroemoji) · [PyPI](https://pypi.org/project/xeroemoji/) · [Telegram stickers](https://t.me/addstickers/xeroemoji_by_xerographer) · [Signal stickers](https://signal.art/addstickers/#pack_id=36a2965e47352588ba3a683119dec0d0&pack_key=4e1a9fe28a3e055d8a7035fecfb76c581ab1b967ae3beff262dafbf7bddc1a68) · [7TV emotes](https://7tv.app/emote-sets/01M7ZZ6GXVBZEYDVPT4ED5PHEW) · Artwork CC BY 4.0, free for any use with credit ([licensing](LICENSING.md))
 
+**Use it with Iconify** (collection `xero-emoji`, also on npm as `@iconify-json/xero-emoji`):
+```html
+<script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+<iconify-icon icon="xero-emoji:rocket" width="32"></iconify-icon>
+<img src="https://api.iconify.design/xero-emoji/rocket.svg" width="32" alt="🚀"> <!-- or as a plain image -->
+```
+
 [![Xero Emoji: a city of emoji around a farm plot](docs/images/banner.jpg)](examples/banner/xero-emoji-banner.svg)
 
 **Xero Emoji** is a complete emoji set in the Xerographer style: all **3,963** fully-qualified emoji of **Unicode Emoji 18.0**
