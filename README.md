@@ -14,6 +14,13 @@
 <img src="https://api.iconify.design/xero-emoji/rocket.svg" width="32" alt="🚀"> <!-- or as a plain image -->
 ```
 
+**Use it with LaTeX** ([CTAN `xeroemoji`](https://ctan.org/pkg/xeroemoji), in TeX Live — 173 vector PDF emoji for pdfLaTeX, XeLaTeX and LuaLaTeX):
+```latex
+\usepackage{xeroemoji}
+% ...
+Hello \xeroemoji{grinning-face} and \textxeroemoji{red-heart}!
+```
+
 [![Xero Emoji: a city of emoji around a farm plot](docs/images/banner.jpg)](examples/banner/xero-emoji-banner.svg)
 
 **Xero Emoji** is a complete emoji set in the Xerographer style: all **3,963** fully-qualified emoji of **Unicode Emoji 18.0**
